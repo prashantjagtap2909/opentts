@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: OpenTTS
+message: >-
+  If you use OpenTTS, please cite it as below.
+authors:
+  - name: OpenTTS contributors
+    given-names: OpenTTS contributors
+version: 1.0.0
+date-released: 2026-12-13
+url: https://github.com/prashantjagtap2909/opentts
+repository-code: https://github.com/prashantjagtap2909/opentts
+license: MIT
+abstract: >-
+  A free, open-source, frontend-only text-to-speech studio that runs
+  entirely in the browser. System voices instantly, neural Kokoro
+  voices generated locally with downloadable WAV audio, a recordings
+  library in IndexedDB, Markdown-clean reading mode, subtitle export,
+  and Cloudflare Workers deployment. No account, no server, no uploads.
+keywords:
+  - text to speech
+  - tts
+  - speech synthesis
+  - open source
+  - kokoro
+  - transformers.js
+  - voice reader

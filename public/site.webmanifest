@@ -1,0 +1,10 @@
+{
+  "name": "OpenTTS",
+  "short_name": "OpenTTS",
+  "description": "Free, open-source text-to-speech studio that runs entirely in your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#171717",
+  "theme_color": "#4f46e5",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
