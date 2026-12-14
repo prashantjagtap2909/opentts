@@ -23,7 +23,7 @@
     "cf:preview": "next build && wrangler dev"
   },
   "dependencies": {
-    "@huggingface/transformers": "^3.8.1",
+    "@huggingface/transformers": "^4.3.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "kokoro-js": "^1.2.1",
