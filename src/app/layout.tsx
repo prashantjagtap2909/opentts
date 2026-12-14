@@ -3,7 +3,7 @@ import "./globals.css";
 import { Providers } from "@/providers";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://prashantjagtap2909.github.io/opentts/"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://opentts.prashantjagtap06532.workers.dev/"),
   title: { default: "OpenTTS - Free Open-Source Text to Speech", template: "%s · OpenTTS" },
   description:
     "OpenTTS is a free, open-source text-to-speech studio that runs entirely in your browser. System voices instantly, neural Kokoro voices with downloadable WAV audio - no account, no server, no uploads.",

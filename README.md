@@ -5,6 +5,7 @@
 No account. No server. No uploads. Your text never leaves your device.
 
 **Repository:** https://github.com/prashantjagtap2909/opentts
+**Live site:** https://opentts.prashantjagtap06532.workers.dev/
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Next.js](https://img.shields.io/badge/Next.js-16-black) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
 
